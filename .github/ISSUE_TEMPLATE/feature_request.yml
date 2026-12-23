@@ -1,0 +1,68 @@
+name: Feature Request
+description: Suggest a new feature or an improvement to an existing one
+title: "[Feat]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for a new feature or enhancement? Focus on the **problem you are trying to solve** so the team can discuss the best technical approach.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement (User Story)
+      description: Describe the current pain point and who is affected.
+      placeholder: "As a [role], I struggle to [do X] because [reason], which results in [impact]."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Briefly describe the solution or behavior you would like to see.
+      placeholder: "Add an Export CSV option on the Transaction History page that respects active date filters."
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance Criteria (Definition of Done)
+      description: Measurable conditions required for this feature to be considered complete.
+      placeholder: |
+        - [ ] Criterion 1 (e.g., accessible only to ADMIN and FINANCE roles)
+        - [ ] Criterion 2 (e.g., CSV columns include ID, UTC timestamp, amount, status)
+        - [ ] Criterion 3 (e.g., exporting 50,000 rows completes in under 10 seconds)
+    validations:
+      required: false
+
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: Alternatives Considered / Out of Scope
+      description: Any alternative approaches you considered, or items intentionally excluded from this iteration.
+      placeholder: "Exporting to .xlsx with custom styling is deferred to a future iteration."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority / Urgency
+      description: How urgent is this feature request?
+      options:
+        - "High (Needed for upcoming release / business blocker)"
+        - "Medium (Significantly improves productivity or UX)"
+        - "Low (Nice to have / long-term improvement)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context / Mockups
+      description: Add links to Figma designs, PRDs, wireframes, or other references if available.
+    validations:
+      required: false
