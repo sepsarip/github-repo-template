@@ -1,6 +1,6 @@
 name: Feature Request
 description: Suggest a new feature or an improvement to an existing one
-title: "[Feat]: "
+title: "[Feature Request]: "
 labels: ["enhancement", "needs-triage"]
 body:
   - type: markdown
