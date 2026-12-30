@@ -8,6 +8,7 @@ Reusable baseline configuration and setup cheat sheet for new projects. Copy the
 
 ```text
 .github/
+├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── PULL_REQUEST_TEMPLATE.md
 └── ISSUE_TEMPLATE/
@@ -46,6 +47,11 @@ Stack-agnostic contributing guide matching the conventions in this repository:
 - Covers structured issue reporting (with a note not to report security issues publicly), branch/PR workflow, Conventional Commits, and PR expectations.
 - Includes clearly marked placeholders for project-specific setup, test, lint, and build commands (plus an optional `CODE_OF_CONDUCT.md` link).
 - Placed in `.github/` so copying `.github/` includes it automatically. GitHub resolves `CONTRIBUTING.md` in `.github/` -> repository root -> `docs/` order and automatically links it on new issues, new PRs, and `/contribute`. **After copying `.github/`, you can move it to the repository root (`CONTRIBUTING.md`) or `docs/CONTRIBUTING.md` as needed.**
+
+### 5. `.github/CODE_OF_CONDUCT.md`
+Reusable community Code of Conduct based on [Contributor Covenant v2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct.html) with proper source attribution:
+- Includes an `[INSERT CONTACT METHOD]` placeholder in the **Enforcement** section — replace it before publishing, or remove the file if you are not ready to enforce it.
+- Placed in `.github/` so copying `.github/` includes it automatically. GitHub resolves `CODE_OF_CONDUCT.md` in `.github/` -> repository root -> `docs/` order. **After copying `.github/`, you can move it to the repository root (`CODE_OF_CONDUCT.md`) or `docs/CODE_OF_CONDUCT.md` as needed.**
 
 ---
 
@@ -101,3 +107,5 @@ Configure these settings in your repository right after creating it.
 3. Apply the **General** and **Ruleset** settings listed above.
 4. *(Optional)* In `.github/ISSUE_TEMPLATE/config.yml`, uncomment `contact_links` and replace `OWNER/REPO` if you enable GitHub Discussions or Private vulnerability reporting (enable **Private vulnerability reporting** in repository Security settings for `/security/advisories/new`).
 5. Customize the project-specific placeholders in `.github/CONTRIBUTING.md` (and optionally move it to the repository root or `docs/`).
+6. Replace `[INSERT CONTACT METHOD]` in `.github/CODE_OF_CONDUCT.md` before publishing (or remove the file if you are not ready to enforce it). You can also move it to the repository root or `docs/` after copying.
+
