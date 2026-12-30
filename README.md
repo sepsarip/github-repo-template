@@ -48,7 +48,7 @@ Stack-agnostic contributing guide matching the conventions in this repository:
 - Includes clearly marked placeholders for project-specific setup, test, lint, and build commands (plus an optional `CODE_OF_CONDUCT.md` link).
 - Placed in `.github/` so copying `.github/` includes it automatically. GitHub resolves `CONTRIBUTING.md` in `.github/` -> repository root -> `docs/` order and automatically links it on new issues, new PRs, and `/contribute`. **After copying `.github/`, you can move it to the repository root (`CONTRIBUTING.md`) or `docs/CONTRIBUTING.md` as needed.**
 
-### 5. `.github/CODE_OF_CONDUCT.md`
+### 6. `.github/CODE_OF_CONDUCT.md`
 Reusable community Code of Conduct based on [Contributor Covenant v2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct.html) with proper source attribution:
 - Includes an `[INSERT CONTACT METHOD]` placeholder in the **Enforcement** section — replace it before publishing, or remove the file if you are not ready to enforce it.
 - Placed in `.github/` so copying `.github/` includes it automatically. GitHub resolves `CODE_OF_CONDUCT.md` in `.github/` -> repository root -> `docs/` order. **After copying `.github/`, you can move it to the repository root (`CODE_OF_CONDUCT.md`) or `docs/CODE_OF_CONDUCT.md` as needed.**
