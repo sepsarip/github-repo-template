@@ -37,7 +37,7 @@ Problem-first GitHub Issue Form for feature proposals:
 ### 4. `.github/ISSUE_TEMPLATE/config.yml`
 Controls the **New Issue** chooser page:
 - Sets `blank_issues_enabled: false` so contributors must pick a structured form.
-- Includes commented-out `contact_links` for GitHub Discussions and Security Policy (uncomment and update `OWNER/REPO` if used).
+- Includes commented-out `contact_links` for GitHub Discussions and Private Vulnerability Reporting (uncomment and update `OWNER/REPO` if used).
 
 ---
 
@@ -91,4 +91,4 @@ Configure these settings in your repository right after creating it.
 1. Copy the `.github/` folder to the root of your repository and push it to `main` (GitHub only activates templates on the default branch).
 2. Go to **Issues -> Labels** and create the `needs-triage` label (`bug` and `enhancement` exist by default; GitHub only auto-applies labels that already exist).
 3. Apply the **General** and **Ruleset** settings listed above.
-4. *(Optional)* In `.github/ISSUE_TEMPLATE/config.yml`, uncomment `contact_links` and replace `OWNER/REPO` if you enable GitHub Discussions or a Security Policy.
+4. *(Optional)* In `.github/ISSUE_TEMPLATE/config.yml`, uncomment `contact_links` and replace `OWNER/REPO` if you enable GitHub Discussions or Private vulnerability reporting (enable **Private vulnerability reporting** in repository Security settings for `/security/advisories/new`).
