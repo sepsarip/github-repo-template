@@ -8,6 +8,7 @@ Reusable baseline configuration and setup cheat sheet for new projects. Copy the
 
 ```text
 .github/
+├── CONTRIBUTING.md
 ├── PULL_REQUEST_TEMPLATE.md
 └── ISSUE_TEMPLATE/
     ├── bug_report.yml
@@ -38,6 +39,12 @@ Problem-first GitHub Issue Form for feature proposals:
 Controls the **New Issue** chooser page:
 - Sets `blank_issues_enabled: false` so contributors must pick a structured form.
 - Includes commented-out `contact_links` for GitHub Discussions and Security Policy (uncomment and update `OWNER/REPO` if used).
+
+### 5. `.github/CONTRIBUTING.md`
+Stack-agnostic contributing guide matching the conventions in this repository:
+- Covers structured issue reporting (with a note not to report security issues publicly), branch/PR workflow, Conventional Commits, and PR expectations.
+- Includes clearly marked placeholders for project-specific setup, test, lint, and build commands (plus an optional `CODE_OF_CONDUCT.md` link).
+- Placed in `.github/` so copying `.github/` includes it automatically. GitHub resolves `CONTRIBUTING.md` in `.github/` -> repository root -> `docs/` order and automatically links it on new issues, new PRs, and `/contribute`. **After copying `.github/`, you can move it to the repository root (`CONTRIBUTING.md`) or `docs/CONTRIBUTING.md` as needed.**
 
 ---
 
@@ -92,3 +99,4 @@ Configure these settings in your repository right after creating it.
 2. Go to **Issues -> Labels** and create the `needs-triage` label (`bug` and `enhancement` exist by default; GitHub only auto-applies labels that already exist).
 3. Apply the **General** and **Ruleset** settings listed above.
 4. *(Optional)* In `.github/ISSUE_TEMPLATE/config.yml`, uncomment `contact_links` and replace `OWNER/REPO` if you enable GitHub Discussions or a Security Policy.
+5. Customize the project-specific placeholders in `.github/CONTRIBUTING.md` (and optionally move it to the repository root or `docs/`).
