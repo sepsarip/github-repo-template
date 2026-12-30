@@ -32,7 +32,7 @@ GitHub Issue Form for structured bug reports:
 ### 3. `.github/ISSUE_TEMPLATE/feature_request.yml`
 Problem-first GitHub Issue Form for feature proposals:
 - Focuses on `Problem Statement (User Story)` before `Proposed Solution`, plus `Acceptance Criteria (Definition of Done)` and `Out of Scope`.
-- Automatically prepends `[Feat]: ` to the title and applies `enhancement` and `needs-triage` labels.
+- Automatically prepends `[Feature Request]: ` to the title and applies `enhancement` and `needs-triage` labels.
 
 ### 4. `.github/ISSUE_TEMPLATE/config.yml`
 Controls the **New Issue** chooser page:
