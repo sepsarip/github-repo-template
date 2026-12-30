@@ -20,6 +20,7 @@ Reusable baseline configuration and setup cheat sheet for new projects. Copy the
 Automatically populates the description whenever a Pull Request is opened. Designed to be lean and high-signal:
 - **Issue Link at the top (`Closes #`)**: Lets reviewers immediately jump to the related issue/ticket and auto-closes GitHub Issues on merge.
 - **`Summary` vs `Changes`**: `Summary` explains *why* the change is needed; `Changes` lists *what* changed technically (optional for small PRs).
+- **Optional `Risk / Breaking Changes` prompt**: Included as an HTML comment between `Changes` and `Verification` so authors are reminded to call out breaking changes, migrations, or rollback notes when needed without cluttering rendered descriptions on routine PRs.
 - **`Verification`**: Shows *how* the author proved the change works (unit tests, manual checks, screenshots) instead of repetitive setup steps.
 - **Minimal `Checklist`**: Kept to 2 non-automated checks (self-review & tests/docs) to avoid checkbox fatigue.
 - **No `Type of Change` section**: Intentionally omitted because PR titles follow Conventional Commits.

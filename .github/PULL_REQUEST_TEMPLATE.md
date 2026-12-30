@@ -9,6 +9,8 @@ Closes #
 - 
 - 
 
+<!-- Optional: Add a "## Risk / Breaking Changes" section if this PR introduces breaking API/schema changes, migrations, config/env changes, or rollback considerations. -->
+
 ## Verification
 <!-- How did you verify this works? (unit tests, manual check, screenshots) -->
 
