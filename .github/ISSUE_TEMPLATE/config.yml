@@ -9,6 +9,7 @@ blank_issues_enabled: false
 #   - name: General Q&A & Discussions
 #     url: https://github.com/OWNER/REPO/discussions
 #     about: Use GitHub Discussions for questions, early ideas, or open-ended discussions.
+#   # Requires "Private vulnerability reporting" enabled in repository Security settings (GitHub displays SECURITY.md above the form if present).
 #   - name: Security Vulnerability Report
-#     url: https://github.com/OWNER/REPO/security/policy
+#     url: https://github.com/OWNER/REPO/security/advisories/new
 #     about: Please do not report security vulnerabilities through public issues.
