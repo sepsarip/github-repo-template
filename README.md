@@ -8,6 +8,7 @@ Reusable baseline configuration and setup cheat sheet for new projects. Copy the
 
 ```text
 .github/
+├── CODE_OF_CONDUCT.md
 ├── PULL_REQUEST_TEMPLATE.md
 └── ISSUE_TEMPLATE/
     ├── bug_report.yml
@@ -38,6 +39,11 @@ Problem-first GitHub Issue Form for feature proposals:
 Controls the **New Issue** chooser page:
 - Sets `blank_issues_enabled: false` so contributors must pick a structured form.
 - Includes commented-out `contact_links` for GitHub Discussions and Security Policy (uncomment and update `OWNER/REPO` if used).
+
+### 5. `.github/CODE_OF_CONDUCT.md`
+Reusable community Code of Conduct based on [Contributor Covenant v2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct.html) with proper source attribution:
+- Includes an `[INSERT CONTACT METHOD]` placeholder in the **Enforcement** section — replace it before publishing, or remove the file if you are not ready to enforce it.
+- Placed in `.github/` so copying `.github/` includes it automatically. GitHub resolves `CODE_OF_CONDUCT.md` in `.github/` -> repository root -> `docs/` order. **After copying `.github/`, you can move it to the repository root (`CODE_OF_CONDUCT.md`) or `docs/CODE_OF_CONDUCT.md` as needed.**
 
 ---
 
@@ -92,3 +98,4 @@ Configure these settings in your repository right after creating it.
 2. Go to **Issues -> Labels** and create the `needs-triage` label (`bug` and `enhancement` exist by default; GitHub only auto-applies labels that already exist).
 3. Apply the **General** and **Ruleset** settings listed above.
 4. *(Optional)* In `.github/ISSUE_TEMPLATE/config.yml`, uncomment `contact_links` and replace `OWNER/REPO` if you enable GitHub Discussions or a Security Policy.
+5. Replace `[INSERT CONTACT METHOD]` in `.github/CODE_OF_CONDUCT.md` before publishing (or remove the file if you are not ready to enforce it). You can also move it to the repository root or `docs/` after copying.
